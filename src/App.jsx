@@ -40,9 +40,6 @@ export function App() {
             {/* Barbershop Hero Showcase */}
             <BarbershopHero />
 
-            {/* Network Connection Recommendation Banner */}
-            <NetworkDisclaimer />
-
             {/* Interactive Radio AM/FM Tuner Dial */}
             <RadioTuner
               activeRotationId={playerProps.activeRotationId}
@@ -124,6 +121,9 @@ export function App() {
             )}
           </div>
         )}
+
+        {/* Compact Network Connection Recommendation Bar (Lower Section) */}
+        <NetworkDisclaimer />
       </main>
 
       {/* Footer */}

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Dark Slate Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+
+    <!-- Crimson to Orange Liquid Accent Gradient -->
+    <linearGradient id="roseOrangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+
+    <!-- Warm Gold Metal Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+
+    <!-- Silver Chrome Scissors Gradient -->
+    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+
+    <!-- Barber Pole Stripe Pattern -->
+    <pattern id="barberStripe" width="32" height="32" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="32" fill="#E11D48"/>
+      <rect x="8" width="8" height="32" fill="#FFFFFF"/>
+      <rect x="16" width="8" height="32" fill="#2563EB"/>
+      <rect x="24" width="8" height="32" fill="#FFFFFF"/>
+    </pattern>
+
+    <!-- Soft Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Base Rounded Container Badge -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bgGrad)" stroke="url(#roseOrangeGrad)" stroke-width="12"/>
+
+  <!-- Left & Right Barber Pole Vertical Accent Pillars -->
+  <rect x="36" y="70" width="22" height="370" rx="11" fill="url(#barberStripe)"/>
+  <rect x="454" y="70" width="22" height="370" rx="11" fill="url(#barberStripe)"/>
+
+  <!-- Radio Antenna & Live Broadcast Signal Waves -->
+  <!-- Central Antenna Rod -->
+  <path d="M 256 150 L 256 80" stroke="url(#goldGrad)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="72" r="12" fill="#E11D48" filter="url(#glow)"/>
+
+  <!-- Broadcast Waves (Left & Right) -->
+  <path d="M 210 65 A 50 50 0 0 0 210 115" fill="none" stroke="#E11D48" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 180 50 A 80 80 0 0 0 180 130" fill="none" stroke="#F97316" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+
+  <path d="M 302 65 A 50 50 0 0 1 302 115" fill="none" stroke="#E11D48" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 332 50 A 80 80 0 0 1 332 130" fill="none" stroke="#F97316" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Retro Radio Body Shell -->
+  <rect x="76" y="140" width="360" height="290" rx="40" fill="#1E293B" stroke="url(#goldGrad)" stroke-width="6"/>
+
+  <!-- Frequency Display Bar (Top of Radio) -->
+  <rect x="106" y="165" width="300" height="46" rx="14" fill="#090D16" stroke="#334155" stroke-width="3"/>
+  <!-- Dial Line & Ticker -->
+  <line x1="126" y1="188" x2="386" y2="188" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <line x1="150" y1="178" x2="150" y2="198" stroke="#64748B" stroke-width="2"/>
+  <line x1="200" y1="178" x2="200" y2="198" stroke="#64748B" stroke-width="2"/>
+  <line x1="256" y1="172" x2="256" y2="204" stroke="#E11D48" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+  <line x1="312" y1="178" x2="312" y2="198" stroke="#64748B" stroke-width="2"/>
+  <line x1="362" y1="178" x2="362" y2="198" stroke="#64748B" stroke-width="2"/>
+
+  <!-- Left Speaker Grille Circle -->
+  <circle cx="166" cy="300" r="70" fill="#0F172A" stroke="#334155" stroke-width="4"/>
+  <!-- Grille slots -->
+  <circle cx="166" cy="300" r="54" fill="none" stroke="url(#roseOrangeGrad)" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="166" cy="300" r="36" fill="none" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="6 4" opacity="0.7"/>
+  <circle cx="166" cy="300" r="16" fill="url(#roseOrangeGrad)"/>
+
+  <!-- Right Speaker / Tape Reel Circle -->
+  <circle cx="346" cy="300" r="70" fill="#0F172A" stroke="#334155" stroke-width="4"/>
+  <!-- Reel spokes -->
+  <circle cx="346" cy="300" r="54" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="346" cy="300" r="36" fill="none" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="6 4" opacity="0.7"/>
+  <circle cx="346" cy="300" r="16" fill="url(#goldGrad)"/>
+
+  <!-- Center Barber Scissors Emblem (Symbolizing Deluxe Saloon) -->
+  <g transform="translate(256, 300) scale(1.15)">
+    <!-- Scissor Blade 1 -->
+    <g transform="rotate(-35)">
+      <!-- Loop Handle -->
+      <circle cx="-38" cy="42" r="14" fill="none" stroke="url(#chromeGrad)" stroke-width="6"/>
+      <!-- Finger Tang -->
+      <path d="M -50 48 Q -58 54 -54 60" fill="none" stroke="url(#chromeGrad)" stroke-width="4" stroke-linecap="round"/>
+      <!-- Blade -->
+      <path d="M -30 32 L 0 0 L 12 -45 Q 14 -58 8 -65 Q 2 -58 0 -45 L -14 0 Z" fill="url(#chromeGrad)"/>
+    </g>
+    <!-- Scissor Blade 2 -->
+    <g transform="rotate(35) scale(-1, 1)">
+      <!-- Loop Handle -->
+      <circle cx="-38" cy="42" r="14" fill="none" stroke="url(#chromeGrad)" stroke-width="6"/>
+      <!-- Finger Tang -->
+      <path d="M -50 48 Q -58 54 -54 60" fill="none" stroke="url(#chromeGrad)" stroke-width="4" stroke-linecap="round"/>
+      <!-- Blade -->
+      <path d="M -30 32 L 0 0 L 12 -45 Q 14 -58 8 -65 Q 2 -58 0 -45 L -14 0 Z" fill="url(#chromeGrad)"/>
+    </g>
+    <!-- Center Brass Pivot Screw -->
+    <circle cx="0" cy="0" r="7" fill="url(#goldGrad)" stroke="#0F172A" stroke-width="2"/>
+  </g>
+
+  <!-- Bottom Brand Badge: "DELUXE SALOON" -->
+  <rect x="146" y="390" width="220" height="26" rx="13" fill="url(#roseOrangeGrad)"/>
+  <text x="256" y="407" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-weight="900" font-size="12" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">DELUXE SALOON</text>
+
+</svg>
